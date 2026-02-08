@@ -1,0 +1,143 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    block-size: border-box;
+}
+
+.container{
+max-width: 440px;
+margin-left: auto;
+margin-right: auto;
+padding-left: 12px;
+padding-right: 12px;
+
+/* border: solid 1px black; */
+
+}
+
+.header{
+
+}
+
+.header__nav{
+background-color: #FFFFFF;
+padding: 20px; 
+}
+.header__nav-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header__logo{
+    font-size: 20px;
+    color: #242424;
+    font-weight: 400;
+    font-family: Share Tech Mono;
+}
+.header__list{
+    display: flex;
+    gap: 80px;
+    list-style: none;
+}
+
+.header__link{
+    font-size: 20px;
+    color: #242424;
+    font-weight: 400;
+    text-decoration: none;
+    font-family: Share Tech Mono;
+
+}
+.header__content{
+    height: 610px;
+    border: solid 1px black;
+   background-image: url(./image/tog2.jpg);
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   flex-direction: column;
+
+}
+.header_title{
+    font-family: Share Tech Mono;
+    font-size: 80px;
+    font-weight: 400;
+    font-style: regular;
+    color: #242424;
+    margin-bottom: 40px;
+
+}   
+
+
+
+.header_button{
+    font-size: 24px;
+    font-weight: 400;
+    font-family: Share Tech Mono;
+    font-style: regular;
+    font-family: Share tech Mono;
+    color: #242424;
+    background: #FFFFFF;
+    padding: 16px 105px;
+}
+
+
+
+
+
+
+.about{
+    ;
+}
+
+.about__title{
+    font-family: Share Tech Mono;
+    font-size: 40px;
+    font-weight: 400;
+    font-style: regular;
+    color: #242424;
+}
+
+
+.about__content{
+/* display: flex; */
+align-items: start;
+justify-content: space-between;
+
+}
+
+.about__image{
+    width: 640px;
+    height: 385px;
+}
+
+
+
+.about__info{
+    width: 400px;
+    font-size: 20px;
+    font-family: Share tech Monon;
+    font-style: regular;
+    color: #242424;
+    
+
+}
+
+
+
+.work_content{
+    /* display: flex; */
+    align-items: center;
+    justify-content: space-between;
+}
+.work__image{
+    
+    width: 545px;
+    height: 375px;
+}
+.work__info{
+    font-size: 20px;
+    font-family: Share tech Monon;
+    width: 400px;
+    font-style: regular ;
+}
